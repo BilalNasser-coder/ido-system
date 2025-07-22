@@ -1,0 +1,519 @@
+{
+	"name": "vscode-laravel",
+	"publisher": "laravel",
+	"displayName": "Laravel",
+	"description": "Official VS Code extension for Laravel",
+	"version": "1.0.11",
+	"engines": {
+		"vscode": "^1.89.0"
+	},
+	"keywords": [
+		"laravel",
+		"php",
+		"blade",
+		"eloquent"
+	],
+	"icon": "icon.png",
+	"homepage": "https://github.com/laravel/vs-code-extension",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/laravel/vs-code-extension"
+	},
+	"bugs": {
+		"url": "https://github.com/laravel/vs-code-extension/issues"
+	},
+	"categories": [
+		"Other"
+	],
+	"activationEvents": [
+		"onLanguage:php"
+	],
+	"main": "./dist/extension.js",
+	"grammars": [
+		{
+			"language": "blade",
+			"scopeName": "text.html.php.blade",
+			"path": "./syntaxes/blade.tmLanguage.json",
+			"embeddedLanguages": {
+				"source.php": "php",
+				"source.css": "css",
+				"source.js": "javascript"
+			}
+		}
+	],
+	"contributes": {
+		"languages": [
+			{
+				"id": "blade",
+				"aliases": [
+					"Blade",
+					"blade"
+				],
+				"extensions": [
+					".blade.php"
+				],
+				"configuration": "./blade.configuration.json"
+			}
+		],
+		"grammars": [
+			{
+				"language": "blade",
+				"scopeName": "text.html.php.blade",
+				"path": "./syntaxes/blade.tmLanguage.json",
+				"embeddedLanguages": {
+					"source.php": "php",
+					"source.css": "css",
+					"source.js": "javascript"
+				}
+			}
+		],
+		"configuration": {
+			"title": "Laravel",
+			"properties": {
+				"Laravel.phpEnvironment": {
+					"type": "string",
+					"enum": [
+						"auto",
+						"herd",
+						"valet",
+						"sail",
+						"lando",
+						"local"
+					],
+					"enumItemLabels": [
+						"Auto Detect",
+						"Herd",
+						"Valet",
+						"Sail",
+						"Lando",
+						"Local"
+					],
+					"markdownEnumDescriptions": [
+						"Auto detect the local PHP environment.",
+						"Auto detect PHP version Herd is using for the project.",
+						"Auto detect PHP version Valet is using for the project.",
+						"Sail",
+						"Lando",
+						"Use PHP installed on the local machine."
+					],
+					"default": "auto",
+					"markdownDescription": "Local PHP environment. If you have a value for `#Laravel.phpCommand#` this setting will be ignored and that value will be used instead."
+				},
+				"Laravel.phpCommand": {
+					"type": "string",
+					"description": "Template for running PHP code. Use {code} as an optional placeholder for the php file to run. e.g. `php \"{code}\"`.\n\nIf no {code} is present, code filepath will be appended to the command."
+				},
+				"Laravel.basePath": {
+					"type": "string",
+					"default": "",
+					"markdownDescription": "_Relative_ base path for the Laravel project. This is used to resolve paths in the project. e.g. src, code/backend\n\n_Requires extension reload after changing._"
+				},
+				"Laravel.showErrorPopups": {
+					"type": "boolean",
+					"default": true,
+					"description": "Show popups for errors."
+				},
+				"Laravel.env.viteQuickFix": {
+					"type": "boolean",
+					"default": true,
+					"description": "Enable quickfix for adding VITE_ variables from regular env variables."
+				},
+				"Laravel.eloquent.generateDocBlocks": {
+					"type": "boolean",
+					"default": true,
+					"description": "Automatically generate Eloquent doc blocks for models as IDE helpers."
+				},
+				"Laravel.blade.autoSpaceTags": {
+					"type": "boolean",
+					"default": true,
+					"description": "Automatically add spacing around Blade echo and comment tags."
+				},
+				"Laravel.appBinding.diagnostics": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable diagnostics for app bindings."
+				},
+				"Laravel.appBinding.hover": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable hover information for app bindings."
+				},
+				"Laravel.appBinding.link": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable linking for app bindings."
+				},
+				"Laravel.appBinding.completion": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable completion for app bindings."
+				},
+				"Laravel.asset.diagnostics": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable diagnostics for asset."
+				},
+				"Laravel.asset.hover": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable hover information for asset."
+				},
+				"Laravel.asset.link": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable linking for asset."
+				},
+				"Laravel.asset.completion": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable completion for asset."
+				},
+				"Laravel.auth.diagnostics": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable diagnostics for auth."
+				},
+				"Laravel.auth.hover": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable hover information for auth."
+				},
+				"Laravel.auth.link": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable linking for auth."
+				},
+				"Laravel.auth.completion": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable completion for auth."
+				},
+				"Laravel.bladeComponent.link": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable linking for Blade components."
+				},
+				"Laravel.bladeComponent.completion": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable completion for Blade components."
+				},
+				"Laravel.bladeComponent.hover": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable hover information for Blade components."
+				},
+				"Laravel.config.diagnostics": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable diagnostics for config."
+				},
+				"Laravel.config.hover": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable hover information for config."
+				},
+				"Laravel.config.link": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable linking for config."
+				},
+				"Laravel.config.completion": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable completion for config."
+				},
+				"Laravel.controllerAction.diagnostics": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable diagnostics for controller actions."
+				},
+				"Laravel.controllerAction.hover": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable hover information for controller actions."
+				},
+				"Laravel.controllerAction.link": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable linking for controller actions."
+				},
+				"Laravel.controllerAction.completion": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable completion for controller actions."
+				},
+				"Laravel.env.diagnostics": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable diagnostics for env."
+				},
+				"Laravel.env.hover": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable hover information for env."
+				},
+				"Laravel.env.link": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable linking for env."
+				},
+				"Laravel.env.completion": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable completion for env."
+				},
+				"Laravel.inertia.diagnostics": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable diagnostics for Inertia."
+				},
+				"Laravel.inertia.hover": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable hover information for Inertia."
+				},
+				"Laravel.inertia.link": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable linking for Inertia."
+				},
+				"Laravel.inertia.completion": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable completion for Inertia."
+				},
+				"Laravel.livewireComponent.link": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable linking for Livewire components."
+				},
+				"Laravel.livewireComponent.completion": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable completion for Livewire components."
+				},
+				"Laravel.middleware.diagnostics": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable diagnostics for middleware."
+				},
+				"Laravel.middleware.hover": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable hover information for middleware."
+				},
+				"Laravel.middleware.link": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable linking for middleware."
+				},
+				"Laravel.middleware.completion": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable completion for middleware."
+				},
+				"Laravel.mix.diagnostics": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable diagnostics for mix."
+				},
+				"Laravel.mix.hover": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable hover information for mix."
+				},
+				"Laravel.mix.link": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable linking for mix."
+				},
+				"Laravel.mix.completion": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable completion for mix."
+				},
+				"Laravel.paths.link": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable linking for paths."
+				},
+				"Laravel.route.diagnostics": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable diagnostics for route."
+				},
+				"Laravel.route.hover": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable hover information for route."
+				},
+				"Laravel.route.link": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable linking for route."
+				},
+				"Laravel.route.completion": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable completion for route."
+				},
+				"Laravel.storage.link": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable linking for storage."
+				},
+				"Laravel.storage.completion": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable completion for storage."
+				},
+				"Laravel.storage.diagnostics": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable diagnostics for storage."
+				},
+				"Laravel.translation.diagnostics": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable diagnostics for translation."
+				},
+				"Laravel.translation.hover": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable hover information for translation."
+				},
+				"Laravel.translation.link": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable linking for translation."
+				},
+				"Laravel.translation.completion": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable completion for translation."
+				},
+				"Laravel.view.diagnostics": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable diagnostics for view."
+				},
+				"Laravel.view.hover": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable hover information for view."
+				},
+				"Laravel.view.link": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable linking for view."
+				},
+				"Laravel.view.completion": {
+					"type": "boolean",
+					"default": true,
+					"generated": true,
+					"description": "Enable completion for view."
+				}
+			}
+		}
+	},
+	"scripts": {
+		"pretest": "npm run compile && npm run lint",
+		"lint": "eslint src --ext ts",
+		"test": "vscode-test",
+		"compile": "npm run check-types && node esbuild.js",
+		"check-types": "tsc --noEmit",
+		"watch": "npm-run-all -p watch:*",
+		"watch:esbuild": "node esbuild.js --watch",
+		"watch:tsc": "tsc --noEmit --watch --project tsconfig.json",
+		"vscode:prepublish": "php generate-templates.php && php generate-config.php && ./precheck && npm run package",
+		"package": "npm run check-types && node esbuild.js --production",
+		"installLocal": "vsce package && code --install-extension ./vscode-laravel-$npm_package_version.vsix"
+	},
+	"devDependencies": {
+		"@types/mocha": "^10.0.6",
+		"@types/node": "18.x",
+		"@types/vscode": "^1.89.0",
+		"@typescript-eslint/eslint-plugin": "^7.7.1",
+		"@typescript-eslint/parser": "^7.7.1",
+		"@vscode/test-cli": "^0.0.9",
+		"@vscode/test-electron": "^2.3.9",
+		"esbuild": ">=0.25.0",
+		"eslint": "^8.57.0",
+		"typescript": "^5.4.5"
+	},
+	"dependencies": {
+		"axios": "^1.8.2",
+		"extract-zip": "^2.0.1",
+		"find-up": "^7.0.0",
+		"glob": "^11.0.0",
+		"npm-run-all": "^4.1.5",
+		"rimraf": "^6.0.1",
+		"uuid": "^11.0.3",
+		"vscode-html-languageservice": "^5.2.0",
+		"vscode-languageclient": "^9.0.1",
+		"vscode-languageserver-textdocument": "^1.0.11",
+		"vscode-languageserver-types": "^3.17.5"
+	},
+	"__metadata": {
+		"installedTimestamp": 1751963710255,
+		"targetPlatform": "undefined",
+		"size": 1205939
+	}
+}

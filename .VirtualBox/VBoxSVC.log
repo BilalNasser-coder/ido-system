@@ -1,0 +1,86 @@
+00:00:00.004427 main     VirtualBox COM Server 7.0.12 r159484 win.amd64 (Oct 12 2023 19:53:29) release log
+00:00:00.004430 main     Log opened 2024-11-23T15:51:58.693766600Z
+00:00:00.004430 main     Build Type: release
+00:00:00.004436 main     OS Product: Windows 11
+00:00:00.004437 main     OS Release: 10.0.22631
+00:00:00.004438 main     OS Service Pack: 
+00:00:00.027124 main     DMI Product Name: 81WD
+00:00:00.038266 main     DMI Product Version: IdeaPad 3 14IIL05
+00:00:00.038283 main     Firmware type: UEFI
+00:00:00.038568 main     Secure Boot: VERR_PRIVILEGE_NOT_HELD
+00:00:00.038591 main     Host RAM: 7934MB (7.7GB) total, 3511MB (3.4GB) available
+00:00:00.038596 main     Executable: C:\Program Files\Oracle\VirtualBox\VBoxSVC.exe
+00:00:00.038596 main     Process ID: 19024
+00:00:00.038597 main     Package type: WINDOWS_64BITS_GENERIC
+00:00:00.105089          VirtualBox: object creation starts
+00:00:00.105300          Home directory: 'C:\Users\Bilal Nasser\.VirtualBox'
+00:00:00.105396          Installed Drivers:
+00:00:00.109382            C:\WINDOWS\system32\DRIVERS\VBoxNetLwf.sys (Version: 7.0.12.9484)
+00:00:00.110103            C:\WINDOWS\system32\DRIVERS\VBoxUSBMon.sys (Version: 7.0.12.9484)
+00:00:00.110517            C:\WINDOWS\system32\DRIVERS\VBoxSup.sys (Version: 7.0.12.9484)
+00:00:00.115623          Loading settings file "C:\Users\Bilal Nasser\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.116932          usbLibGetDevices: Starting USB device enumeration
+00:00:00.144114          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&126f2298&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:00:00.144175          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&126f2298&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+00:00:00.146097          usbLibGetDevices: Found 2 USB devices, 0 captured
+00:00:00.146131          USB: Unknown USB device detected (idVendor: 0x04f2, idProduct: 0xb6d9)
+00:00:00.146163          USB: Unknown USB device detected (idVendor: 0x8087, idProduct: 0x0aaa)
+00:00:00.174220          netIfIsWireless: CreateFile on '\\.\{D71AF38D-D7EB-4D08-858D-1AC27C794E3F}' failed with rcWin=2 (0x2) - ignoring
+00:00:00.176441          netIfIsWireless: CreateFile on '\\.\{670A5F30-F81F-4509-8C4C-3FD1123F13F0}' failed with rcWin=2 (0x2) - ignoring
+00:00:00.180416          HostDnsMonitor: initializing
+00:00:00.186336          HostDnsMonitor: updating information
+00:00:00.186363          HostDnsMonitor: old information
+00:00:00.186363            no server entries
+00:00:00.186364            no domain set
+00:00:00.186364            no search string entries
+00:00:00.186365          HostDnsMonitor: new information
+00:00:00.186365            server 1: 192.168.0.1
+00:00:00.186366            no domain set
+00:00:00.186366            no search string entries
+00:00:00.240491          VD: VDInit finished with VINF_SUCCESS
+00:00:00.241928          Loading settings file "C:\Users\Bilal Nasser\VirtualBox VMs\LinuxMachine\LinuxMachine.vbox" with version "1.19-windows"
+00:00:00.242759          Loading settings file "C:\Users\Bilal Nasser\VirtualBox VMs\csci430L\csci430L.vbox" with version "1.19-windows"
+00:00:00.243608          VirtualBox: object created
+00:00:00.314893          Saving settings file "C:\Users\Bilal Nasser\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.318111          Finished saving settings file "C:\Users\Bilal Nasser\.VirtualBox\VirtualBox.xml"
+00:00:00.318328          Saving settings file "C:\Users\Bilal Nasser\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.320857          Finished saving settings file "C:\Users\Bilal Nasser\.VirtualBox\VirtualBox.xml"
+00:00:00.321079          Saving settings file "C:\Users\Bilal Nasser\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.324208          Finished saving settings file "C:\Users\Bilal Nasser\.VirtualBox\VirtualBox.xml"
+00:00:01.625949          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:15.244536          Launched VM: 2492448 pid: 7300 (0x1c84) frontend: GUI/Qt name: csci430L
+00:00:15.267004          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:21.487217          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:22.091489          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={70401eef-c8e9-466b-9660-45cb3e9979e4} aComponent={ExtPackManagerWrap} aText={No extension pack by the name 'Oracle VM VirtualBox Extension Pack' was found}, preserve=false aResultDetail=0
+00:00:25.171934          ERROR [COM]: aRC=VBOX_E_IPRT_ERROR (0x80bb0005) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={SessionMachine} aText={Saved screenshot data is not available (VERR_NOT_SUPPORTED)}, preserve=false aResultDetail=-37
+00:00:25.369196          netIfIsWireless: CreateFile on '\\.\{D71AF38D-D7EB-4D08-858D-1AC27C794E3F}' failed with rcWin=2 (0x2) - ignoring
+00:00:25.370922          netIfIsWireless: CreateFile on '\\.\{670A5F30-F81F-4509-8C4C-3FD1123F13F0}' failed with rcWin=2 (0x2) - ignoring
+00:00:25.560146          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Starting)}, preserve=false aResultDetail=0
+00:00:25.562172          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Starting)}, preserve=false aResultDetail=0
+00:00:25.567115          Saving settings file "C:\Users\Bilal Nasser\VirtualBox VMs\csci430L\csci430L.vbox" with version "1.19-windows"
+00:00:25.570837          Finished saving settings file "C:\Users\Bilal Nasser\VirtualBox VMs\csci430L\csci430L.vbox"
+00:00:25.582440          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Starting)}, preserve=false aResultDetail=0
+00:00:26.760595          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={ad47ad09-787b-44ab-b343-a082a3f2dfb1} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:00:26.795901          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:00:29.641713          Saving settings file "C:\Users\Bilal Nasser\VirtualBox VMs\csci430L\csci430L.vbox" with version "1.19-windows"
+00:00:29.644897          Finished saving settings file "C:\Users\Bilal Nasser\VirtualBox VMs\csci430L\csci430L.vbox"
+00:00:29.652998          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:00:30.124786          Saving settings file "C:\Users\Bilal Nasser\VirtualBox VMs\csci430L\csci430L.vbox" with version "1.19-windows"
+00:00:30.128897          Finished saving settings file "C:\Users\Bilal Nasser\VirtualBox VMs\csci430L\csci430L.vbox"
+00:00:30.137275          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:00:34.374435          Saving settings file "C:\Users\Bilal Nasser\VirtualBox VMs\csci430L\csci430L.vbox" with version "1.19-windows"
+00:00:34.378696          Finished saving settings file "C:\Users\Bilal Nasser\VirtualBox VMs\csci430L\csci430L.vbox"
+00:00:34.386626          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:00:48.188440          Saving settings file "C:\Users\Bilal Nasser\VirtualBox VMs\csci430L\csci430L.vbox" with version "1.19-windows"
+00:00:48.193674          Finished saving settings file "C:\Users\Bilal Nasser\VirtualBox VMs\csci430L\csci430L.vbox"
+00:00:48.206808          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:02:59.464673 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:02:59.477767 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&126f2298&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:02:59.477969 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&126f2298&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+00:02:59.478322 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:12:51.509013 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:12:51.512348 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&126f2298&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+00:12:51.512779 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:20:59.675428 main     WM_QUERYENDSESSION: shutdown (0x00000000)
+00:20:59.675467 main     VBoxSvc has active connections: bActivity = false, lock count = 2
+00:21:03.722638 main     WM_ENDSESSION: critical (TRUE/0x40000000)

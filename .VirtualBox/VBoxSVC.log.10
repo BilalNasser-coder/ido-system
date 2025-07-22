@@ -1,0 +1,72 @@
+00:00:00.003034 main     VirtualBox COM Server 7.0.12 r159484 win.amd64 (Oct 12 2023 19:53:29) release log
+00:00:00.003036 main     Log opened 2024-10-29T07:59:57.026633700Z
+00:00:00.003036 main     Build Type: release
+00:00:00.003041 main     OS Product: Windows 11
+00:00:00.003042 main     OS Release: 10.0.22631
+00:00:00.003042 main     OS Service Pack: 
+00:00:00.022109 main     DMI Product Name: 81WD
+00:00:00.034688 main     DMI Product Version: IdeaPad 3 14IIL05
+00:00:00.035205 main     Firmware type: UEFI
+00:00:00.035663 main     Secure Boot: VERR_PRIVILEGE_NOT_HELD
+00:00:00.035682 main     Host RAM: 7934MB (7.7GB) total, 2682MB (2.6GB) available
+00:00:00.035686 main     Executable: C:\Program Files\Oracle\VirtualBox\VBoxSVC.exe
+00:00:00.035686 main     Process ID: 22216
+00:00:00.035686 main     Package type: WINDOWS_64BITS_GENERIC
+00:00:00.120540          VirtualBox: object creation starts
+00:00:00.120851          Home directory: 'C:\Users\Bilal Nasser\.VirtualBox'
+00:00:00.121446          Installed Drivers:
+00:00:00.124451            C:\WINDOWS\system32\DRIVERS\VBoxNetLwf.sys (Version: 7.0.12.9484)
+00:00:00.125160            C:\WINDOWS\system32\DRIVERS\VBoxUSBMon.sys (Version: 7.0.12.9484)
+00:00:00.125755            C:\WINDOWS\system32\DRIVERS\VBoxSup.sys (Version: 7.0.12.9484)
+00:00:00.139808          Loading settings file "C:\Users\Bilal Nasser\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.143026          usbLibGetDevices: Starting USB device enumeration
+00:00:00.159432          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&126f2298&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 5
+00:00:00.159533          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&126f2298&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 10
+00:00:00.163950          usbLibGetDevices: Found 2 USB devices, 0 captured
+00:00:00.164022          USB: Unknown USB device detected (idVendor: 0x04f2, idProduct: 0xb6d9)
+00:00:00.164072          USB: Unknown USB device detected (idVendor: 0x8087, idProduct: 0x0aaa)
+00:00:00.201514          netIfIsWireless: CreateFile on '\\.\{D71AF38D-D7EB-4D08-858D-1AC27C794E3F}' failed with rcWin=2 (0x2) - ignoring
+00:00:00.203189          netIfIsWireless: CreateFile on '\\.\{670A5F30-F81F-4509-8C4C-3FD1123F13F0}' failed with rcWin=2 (0x2) - ignoring
+00:00:00.207332          HostDnsMonitor: initializing
+00:00:00.213667          HostDnsMonitor: updating information
+00:00:00.213675          HostDnsMonitor: unchanged
+00:00:00.280355          VD: VDInit finished with VINF_SUCCESS
+00:00:00.291070          Loading settings file "C:\Users\Bilal Nasser\VirtualBox VMs\LinuxMachine\LinuxMachine.vbox" with version "1.19-windows"
+00:00:00.303297          Loading settings file "C:\Users\Bilal Nasser\VirtualBox VMs\ubuntu\ubuntu.vbox" with version "1.19-windows"
+00:00:00.305283          VirtualBox: object created
+00:00:00.376216          Saving settings file "C:\Users\Bilal Nasser\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.380152          Finished saving settings file "C:\Users\Bilal Nasser\.VirtualBox\VirtualBox.xml"
+00:00:00.380437          Saving settings file "C:\Users\Bilal Nasser\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.384547          Finished saving settings file "C:\Users\Bilal Nasser\.VirtualBox\VirtualBox.xml"
+00:00:00.384834          Saving settings file "C:\Users\Bilal Nasser\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.388929          Finished saving settings file "C:\Users\Bilal Nasser\.VirtualBox\VirtualBox.xml"
+00:00:01.698553          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Saved)}, preserve=false aResultDetail=0
+00:00:01.952487          Saving settings file "C:\Users\Bilal Nasser\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:01.957806          Finished saving settings file "C:\Users\Bilal Nasser\.VirtualBox\VirtualBox.xml"
+00:00:05.164173          Launched VM: 962121024 pid: 21068 (0x524c) frontend: GUI/Qt name: ubuntu
+00:00:05.187553          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Saved)}, preserve=false aResultDetail=0
+00:00:10.576603          Saving settings file "C:\Users\Bilal Nasser\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:10.579927          Finished saving settings file "C:\Users\Bilal Nasser\.VirtualBox\VirtualBox.xml"
+00:00:11.950006          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Saved)}, preserve=false aResultDetail=0
+00:00:12.474926          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={70401eef-c8e9-466b-9660-45cb3e9979e4} aComponent={ExtPackManagerWrap} aText={No extension pack by the name 'Oracle VM VirtualBox Extension Pack' was found}, preserve=false aResultDetail=0
+00:00:16.051883          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Restoring)}, preserve=false aResultDetail=0
+00:00:16.085457          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Restoring)}, preserve=false aResultDetail=0
+00:00:17.424772          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={ad47ad09-787b-44ab-b343-a082a3f2dfb1} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:00:17.441696          Saving settings file "C:\Users\Bilal Nasser\VirtualBox VMs\ubuntu\ubuntu.vbox" with version "1.19-windows"
+00:00:17.447308          Finished saving settings file "C:\Users\Bilal Nasser\VirtualBox VMs\ubuntu\ubuntu.vbox"
+00:00:17.492604          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:00:52.246724          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Paused)}, preserve=false aResultDetail=0
+00:00:54.075000          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Saving)}, preserve=false aResultDetail=0
+00:00:54.124953          Saving settings file "C:\Users\Bilal Nasser\VirtualBox VMs\ubuntu\ubuntu.vbox" with version "1.19-windows"
+00:00:54.129640          Finished saving settings file "C:\Users\Bilal Nasser\VirtualBox VMs\ubuntu\ubuntu.vbox"
+00:00:54.133329 SaveState Saving settings file "C:\Users\Bilal Nasser\VirtualBox VMs\ubuntu\ubuntu.vbox" with version "1.19-windows"
+00:00:54.138252 SaveState Finished saving settings file "C:\Users\Bilal Nasser\VirtualBox VMs\ubuntu\ubuntu.vbox"
+00:00:54.167059          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Saved)}, preserve=false aResultDetail=0
+00:00:55.682993          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Saved)}, preserve=false aResultDetail=0
+00:01:01.663768 main     VirtualBox: object deletion starts
+00:01:01.669752 main     ERROR [COM]: aRC=VBOX_E_OBJECT_IN_USE (0x80bb000c) aIID={ad47ad09-787b-44ab-b343-a082a3f2dfb1} aComponent={MediumWrap} aText={Medium 'C:\Users\Bilal Nasser\VirtualBox VMs\LinuxMachine\LinuxMachine.vdi' cannot be closed because it is still attached to 1 virtual machines}, preserve=false aResultDetail=0
+00:01:01.671298 main     ERROR [COM]: aRC=VBOX_E_OBJECT_IN_USE (0x80bb000c) aIID={ad47ad09-787b-44ab-b343-a082a3f2dfb1} aComponent={MediumWrap} aText={Medium 'C:\Users\Bilal Nasser\VirtualBox VMs\ubuntu\ubuntu.vdi' cannot be closed because it is still attached to 1 virtual machines}, preserve=false aResultDetail=0
+00:01:01.674058 main     HostDnsMonitor: shutting down ...
+00:01:01.674271 main     HostDnsMonitor: shut down
+00:01:01.682362 Watcher  ERROR [COM]: aRC=E_ACCESSDENIED (0x80070005) aIID={7682d5eb-f00e-44f1-8ca2-99d08b1cd607} aComponent={VirtualBoxWrap} aText={The object is not ready}, preserve=false aResultDetail=0
+00:01:01.682881 main     VirtualBox: object deleted

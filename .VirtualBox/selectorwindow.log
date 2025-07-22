@@ -1,0 +1,26 @@
+00:00:00.525385 VirtualBox GUI VM Selector Window 7.0.12 r159484 win.amd64 (Oct 12 2023 19:53:29) release log
+00:00:00.525387 Log opened 2024-11-23T15:51:58.976973400Z
+00:00:00.525387 Build Type: release
+00:00:00.525390 OS Product: Windows 11
+00:00:00.525391 OS Release: 10.0.22631
+00:00:00.525391 OS Service Pack: 
+00:00:00.541089 DMI Product Name: 81WD
+00:00:00.545390 DMI Product Version: IdeaPad 3 14IIL05
+00:00:00.545409 Firmware type: UEFI
+00:00:00.545652 Secure Boot: VERR_PRIVILEGE_NOT_HELD
+00:00:00.545669 Host RAM: 7934MB (7.7GB) total, 3503MB (3.4GB) available
+00:00:00.545672 Executable: C:\Program Files\Oracle\VirtualBox\VirtualBox.exe
+00:00:00.545673 Process ID: 10276
+00:00:00.545673 Package type: WINDOWS_64BITS_GENERIC
+00:00:00.545835 Qt version: 5.15.2
+00:00:00.546745 GUI: UIMediumEnumerator: Initial medium-enumeration finished!
+00:00:00.565050 GUI: UIMediumEnumerator: Medium-enumeration started...
+00:00:01.828868 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:25.814063 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:29.885035 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:30.368169 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:34.618128 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:48.434130 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:20:59.910629 GUI: UICommon: Commit data request...
+00:20:59.937093 GUI: UICommon: Handling aboutToQuit request..
+00:21:00.925269 GUI: UICommon: aboutToQuit request handled!
